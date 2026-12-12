@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/santy62kumar/DSA-Problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/santy62kumar/DSA-Problem/tree/master/0027-remove-element) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/santy62kumar/DSA-Problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/santy62kumar/DSA-Problem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/santy62kumar/DSA-Problem/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/santy62kumar/DSA-Problem/tree/master/0202-happy-number) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/santy62kumar/DSA-Problem/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/santy62kumar/DSA-Problem/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/santy62kumar/DSA-Problem/tree/master/0057-insert-interval) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/santy62kumar/DSA-Problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0152-maximum-product-subarray](https://github.com/santy62kumar/DSA-Problem/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/santy62kumar/DSA-Problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/santy62kumar/DSA-Problem/tree/master/0219-contains-duplicate-ii) |
