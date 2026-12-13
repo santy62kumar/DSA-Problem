@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/santy62kumar/DSA-Problem/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/santy62kumar/DSA-Problem/tree/master/0287-find-the-duplicate-number) |
 | [0876-middle-of-the-linked-list](https://github.com/santy62kumar/DSA-Problem/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/santy62kumar/DSA-Problem/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/santy62kumar/DSA-Problem/tree/master/0986-interval-list-intersections) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/santy62kumar/DSA-Problem/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Dynamic Programming
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/santy62kumar/DSA-Problem/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/santy62kumar/DSA-Problem/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/santy62kumar/DSA-Problem/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0977-squares-of-a-sorted-array](https://github.com/santy62kumar/DSA-Problem/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/santy62kumar/DSA-Problem/tree/master/0986-interval-list-intersections) |
 | [1140-stone-game-ii](https://github.com/santy62kumar/DSA-Problem/tree/master/1140-stone-game-ii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/santy62kumar/DSA-Problem/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/santy62kumar/DSA-Problem/tree/master/0056-merge-intervals) |
+| [0977-squares-of-a-sorted-array](https://github.com/santy62kumar/DSA-Problem/tree/master/0977-squares-of-a-sorted-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/santy62kumar/DSA-Problem/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Nim Game
 |  |
